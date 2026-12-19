@@ -1,0 +1,51 @@
+---
+title: "TA & Organizer Guide"
+---
+
+This page summarizes how Teaching Assistants (TAs) and program organizers maintain ReproRehab repositories and websites across cohorts. For copy-ready pod setup instructions, see the [Pod Template](https://reprorehab.github.io/pod-template/) ([GitHub repo](https://github.com/reprorehab/pod-template)).
+
+## Recommended Scope (Code-First)
+
+- Keep GitHub repositories focused on **code, notebooks, Markdown documentation, lightweight images for docs or sites, and small synthetic or simulated demo CSVs**.
+- **Never commit Protected Health Information (PHI)** or identifiable human-subjects/participant data.
+- Store presentation slides, handouts, recordings, and research datasets in **Google Drive** (or OSF, OpenNeuro, or Zenodo) and link to them from your pod's `README.md` or webpage.
+
+## Pod Website Publishing Paths
+
+Every pod website is hosted under the `https://reprorehab.github.io/<repo>/` namespace. Choose the publishing path that best matches your pod's workflow:
+
+| Path | Best For | How Updates Publish |
+| :--- | :--- | :--- |
+| **Default Markdown Template (`jekyll-theme-minimal`)** | Low-maintenance browser editing (default in `pod-template`) | Edit `README.md` directly on GitHub or push to `main`; GitHub Pages updates automatically in about a minute. Zero build scripts required. |
+| **Quarto + GitHub Actions** | Custom pages, R/Python tutorials, and multi-page sites | Edit `.qmd` files (set `execute: freeze: auto` so Actions does not need to install R/Python packages) and push to `main`. GitHub Actions renders and deploys `_site/`. |
+| **Jupyter Book + GitHub Actions** | Multi-chapter notebook textbooks | Maintain `_config.yml`, `_toc.yml`, and notebooks, and push to `main`. GitHub Actions builds and deploys `_build/html/`. |
+
+## Learner Contributions & PR Review
+
+Learners contribute Bootcamp exercises and Self-Guided Learning projects through **Fork + Pull Request** (with a fallback Issue template for project submissions):
+
+- Full learner guide: [`CONTRIBUTING.md`](https://github.com/reprorehab/pod-template/blob/main/CONTRIBUTING.md)
+- Full TA setup and PR review guide: [`TA_SETUP.md`](https://github.com/reprorehab/pod-template/blob/main/TA_SETUP.md)
+
+Quick 3-point PR review checklist:
+
+1. **No PHI (strict requirement):** Confirm zero Protected Health Information or identifiable human-subjects data.
+2. **Code-first hygiene:** Prefer code, Markdown, lightweight doc images, and small synthetic demo CSVs; keep OS/IDE artifacts (`.DS_Store`, `.Rproj.user/`, `__pycache__/`, `*.asv`) out of git.
+3. **Clean placement:** Confirm learner files live inside their own subfolder or append a row to `self-guided-projects/README.md` without overwriting others' work.
+
+## Annual Organizer Playbook
+
+### Start of Each Cohort Year (~15 minutes)
+
+1. Create org teams `YYYY-pod1-tas` through `YYYY-pod5-tas`.
+2. Create `YYYY-pod1` through `YYYY-pod5` from [`reprorehab/pod-template`](https://github.com/reprorehab/pod-template).
+3. Enable GitHub Pages (`main` / root) on each pod repo and grant **Maintain** access to its `YYYY-podN-tas` team.
+4. Set repository descriptions and standardized topics (`cohort-YYYY`, `pod-N`).
+5. Update `reprorehab.github.io` and `.github/profile/README.md` to feature the new cohort on the front page.
+
+### End of Each Cohort Year (~15 minutes)
+
+1. Confirm with TAs whether any unused pod repos have materials hosted elsewhere (import if so; clean up unused stubs).
+2. Enable **Archived** (read-only) mode on completed `YYYY-podN` repos (GitHub Pages sites remain live).
+3. Move `YYYY` from **Active Cohort** to **Past Cohorts** on `reprorehab.github.io` and `.github/profile/README.md`.
+4. Retire or clear write permissions on `YYYY-podN-tas` teams.

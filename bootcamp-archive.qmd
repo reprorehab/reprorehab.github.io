@@ -1,0 +1,29 @@
+---
+title: "Bootcamp Archive (2022–2024)"
+---
+
+The **ReproRehab Bootcamp Archive** consolidates and deduplicates the shared, pod-independent Bootcamp modules originally distributed across the 2022, 2023, and 2024 cohorts.
+
+```{=html}
+<div class="hero-actions" style="margin-bottom: 1.5rem;">
+  <a class="btn-primary-brand" href="https://reprorehab.github.io/bootcamp-archive/">Open Archive Webpage</a>
+  <a class="btn-outline-brand" href="https://github.com/reprorehab/bootcamp-archive">View on GitHub</a>
+</div>
+```
+
+## Archived Modules
+
+| Module / Resource | Description | GitHub Folder / File |
+| :--- | :--- | :--- |
+| **Intro Python** | Introductory Python tutorials and exercises (Weeks 1–2) | [`intro-python/`](https://github.com/reprorehab/bootcamp-archive/tree/main/intro-python) |
+| **MATLAB** | Reproducible joint-angle analysis pipeline, adaptation simulation, and completed scripts | [`matlab/`](https://github.com/reprorehab/bootcamp-archive/tree/main/matlab) |
+| **R** | EEG data merging and wrangling scripts with sample data | [`r/`](https://github.com/reprorehab/bootcamp-archive/tree/main/r) |
+| **Machine Learning** | Curated machine learning video lectures, slides, and tutorials | [`machine-learning/`](https://github.com/reprorehab/bootcamp-archive/tree/main/machine-learning) |
+| **Week 2: Data Management** | Data management and standardization slides, Finley MATLAB code, and Liew study templates | [`week2-data-management/`](https://github.com/reprorehab/bootcamp-archive/tree/main/week2-data-management) |
+| **Week 3: Open Datasets** | Data sharing slides | [`week3-open-datasets/`](https://github.com/reprorehab/bootcamp-archive/tree/main/week3-open-datasets) |
+| **Helpful Resources** | R practice exercises (Andrew Hooyman) and R data cleaning and merging example | [`helpful-resources/`](https://github.com/reprorehab/bootcamp-archive/tree/main/helpful-resources) |
+| **Lecture Reading List** | Supporting papers, tutorials, and reproducibility references | [`Resources.md`](https://github.com/reprorehab/bootcamp-archive/blob/main/Resources.md) |
+
+## License
+
+Unless otherwise noted, materials in the Bootcamp Archive are licensed under [CC-BY-4.0](https://github.com/reprorehab/bootcamp-archive/blob/main/LICENSE).

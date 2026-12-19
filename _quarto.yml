@@ -1,0 +1,39 @@
+project:
+  type: website
+
+website:
+  title: "ReproRehab"
+  site-url: "https://reprorehab.github.io"
+  repo-url: "https://github.com/reprorehab/reprorehab.github.io"
+  navbar:
+    logo: images/reprorehab-logo.webp
+    logo-alt: "ReproRehab"
+    title: false
+    left:
+      - href: index.qmd
+        text: "Home & 2026 Cohort"
+      - href: past-cohorts.qmd
+        text: "Past Cohorts"
+      - href: bootcamp-archive.qmd
+        text: "Bootcamp Archive"
+      - href: ta-guide.qmd
+        text: "TA & Organizer Guide"
+    right:
+      - icon: github
+        href: https://github.com/reprorehab
+        aria-label: "ReproRehab on GitHub"
+      - text: "reprorehab.usc.edu"
+        href: https://www.reprorehab.usc.edu
+  page-footer:
+    left: "ReproRehab | Licensed under [CC-BY-4.0](https://github.com/reprorehab/reprorehab.github.io/blob/main/LICENSE)"
+    right:
+      - text: "GitHub Organization"
+        href: https://github.com/reprorehab
+      - text: "Program Website"
+        href: https://www.reprorehab.usc.edu
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true

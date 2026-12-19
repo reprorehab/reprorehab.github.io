@@ -1,0 +1,132 @@
+---
+title: "ReproRehab"
+pagetitle: "ReproRehab — Reproducible Research in Rehabilitation Science"
+toc: false
+title-block-style: none
+---
+
+```{=html}
+<div class="hero-section">
+  <img src="images/reprorehab-logo.webp" alt="ReproRehab logo" class="hero-logo">
+  <p class="hero-lead">
+    ReproRehab trains rehabilitation researchers in reproducible coding, data management, and open science workflows. This portal links every active pod, archived cohort, shared Bootcamp module, and Teaching Assistant guide in one place.
+  </p>
+  <div class="hero-actions">
+    <a class="btn-primary-brand" href="#active-cohort-2026-2027">Explore 2026 Cohort</a>
+    <a class="btn-outline-brand" href="past-cohorts.html">Past Cohorts (2022–2025)</a>
+    <a class="btn-outline-brand" href="bootcamp-archive.html">Bootcamp Archive</a>
+    <a class="btn-outline-brand" href="ta-guide.html">TA &amp; Organizer Guide</a>
+    <a class="btn-outline-brand" href="https://github.com/reprorehab">GitHub Organization</a>
+  </div>
+</div>
+```
+
+## Active Cohort: 2026–2027 Pods {#active-cohort-2026-2027}
+
+```{=html}
+<div class="pod-grid">
+  <div class="pod-card">
+    <div>
+      <h3>Pod 1</h3>
+      <div class="pod-card-focus">R &amp; Quarto</div>
+      <p>R scripts, reproducible workflows, Quarto documents, and weekly workshop materials.</p>
+      <div class="pod-card-meta"><strong>TAs:</strong> Alexandra Reed, BS &amp; Madeline Ratoza, PT, DPT, PhD</div>
+    </div>
+    <div class="pod-card-links">
+      <a class="btn-primary-brand" href="https://reprorehab.github.io/2026-pod1/">Pod Webpage</a>
+      <a class="btn-outline-brand" href="https://github.com/reprorehab/2026-pod1">GitHub Repo</a>
+    </div>
+  </div>
+
+  <div class="pod-card">
+    <div>
+      <h3>Pod 2</h3>
+      <div class="pod-card-focus">2026 Cohort Pod 2</div>
+      <p>Pod repository and webpage for Bootcamp materials, Self-Guided Learning, and TA projects. Details updated by TAs.</p>
+      <div class="pod-card-meta"><strong>Format:</strong> Markdown &amp; GitHub Pages</div>
+    </div>
+    <div class="pod-card-links">
+      <a class="btn-primary-brand" href="https://reprorehab.github.io/2026-pod2/">Pod Webpage</a>
+      <a class="btn-outline-brand" href="https://github.com/reprorehab/2026-pod2">GitHub Repo</a>
+    </div>
+  </div>
+
+  <div class="pod-card">
+    <div>
+      <h3>Pod 3</h3>
+      <div class="pod-card-focus">Advanced R, Jupyter Book &amp; Quarto</div>
+      <p>Weekly codebooks covering R/RStudio, data import, cleaning, visualization, statistics, text analysis, and cloud computing.</p>
+      <div class="pod-card-meta"><strong>TAs:</strong> Chad Aldridge &amp; Rini Varghese</div>
+    </div>
+    <div class="pod-card-links">
+      <a class="btn-primary-brand" href="https://reprorehab.github.io/2026-pod3/">Pod Webpage</a>
+      <a class="btn-outline-brand" href="https://github.com/reprorehab/2026-pod3">GitHub Repo</a>
+    </div>
+  </div>
+
+  <div class="pod-card">
+    <div>
+      <h3>Pod 4</h3>
+      <div class="pod-card-focus">Intermediate MATLAB &amp; Python</div>
+      <p>Weekly group sessions where learners present programming concepts in MATLAB or Python with paired supplemental materials.</p>
+      <div class="pod-card-meta"><strong>TAs:</strong> Devin S. Austin, PhD &amp; Duncan T. Tulimieri, PhD</div>
+    </div>
+    <div class="pod-card-links">
+      <a class="btn-primary-brand" href="https://reprorehab.github.io/2026-pod4/">Pod Webpage</a>
+      <a class="btn-outline-brand" href="https://github.com/reprorehab/2026-pod4">GitHub Repo</a>
+    </div>
+  </div>
+
+  <div class="pod-card">
+    <div>
+      <h3>Pod 5</h3>
+      <div class="pod-card-focus">2026 Cohort Pod 5</div>
+      <p>Pod repository and webpage for Bootcamp materials, Self-Guided Learning, and TA projects. Details updated by TAs.</p>
+      <div class="pod-card-meta"><strong>Format:</strong> Markdown &amp; GitHub Pages</div>
+    </div>
+    <div class="pod-card-links">
+      <a class="btn-primary-brand" href="https://reprorehab.github.io/2026-pod5/">Pod Webpage</a>
+      <a class="btn-outline-brand" href="https://github.com/reprorehab/2026-pod5">GitHub Repo</a>
+    </div>
+  </div>
+</div>
+```
+
+## Core Program Resources
+
+```{=html}
+<div class="pod-grid">
+  <div class="pod-card pod-card-secondary">
+    <div>
+      <h3>Pod Template</h3>
+      <p>Standard starter repository for new cohort pods, complete with Bootcamp schedule table, learner contributing guide, TA setup guide, PR/Issue templates, and CC-BY-4.0 license.</p>
+    </div>
+    <div class="pod-card-links">
+      <a class="btn-primary-brand" href="https://reprorehab.github.io/pod-template/">Template Webpage</a>
+      <a class="btn-outline-brand" href="https://github.com/reprorehab/pod-template">GitHub Repo</a>
+    </div>
+  </div>
+
+  <div class="pod-card pod-card-secondary">
+    <div>
+      <h3>Bootcamp Archive (2022–2024)</h3>
+      <p>Deduplicated legacy Bootcamp modules covering Intro Python, MATLAB, R, Machine Learning, Data Management, Open Datasets, and supporting reading lists.</p>
+    </div>
+    <div class="pod-card-links">
+      <a class="btn-primary-brand" href="bootcamp-archive.html">Browse Modules</a>
+      <a class="btn-outline-brand" href="https://github.com/reprorehab/bootcamp-archive">GitHub Repo</a>
+    </div>
+  </div>
+
+  <div class="pod-card pod-card-secondary">
+    <div>
+      <h3>TA &amp; Organizer Guide</h3>
+      <p>Code-first guidelines, pod website publishing options, learner Fork + PR review workflow, and annual start-of-year and end-of-year organizer checklists.</p>
+    </div>
+    <div class="pod-card-links">
+      <a class="btn-primary-brand" href="ta-guide.html">Read Guide</a>
+      <a class="btn-outline-brand" href="past-cohorts.html">Past Cohorts</a>
+    </div>
+  </div>
+</div>
+```

@@ -1,0 +1,38 @@
+---
+title: "Past Cohorts (2022–2025)"
+---
+
+All completed cohort repositories are archived in read-only mode on GitHub while keeping their websites live and browseable. For shared, pod-independent modules from the 2022–2024 cohorts, visit the [Bootcamp Archive](bootcamp-archive.qmd).
+
+## 2025–2026 Cohort
+
+| Pod | Focus / Tools | TAs | Status | Webpage | GitHub Repo |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **2025 Pod 3** | Advanced R & Jupyter Book | Andrew Hooyman & Rini Varghese | Archived | [Jupyter Book](https://reprorehab.github.io/2025-pod3/) | [reprorehab/2025-pod3](https://github.com/reprorehab/2025-pod3) |
+| **2025 Pod 5** | Machine Learning from Scratch (Python & Quarto) | — | Archived | [Quarto Site](https://reprorehab.github.io/2025-pod5/) | [reprorehab/2025-pod5](https://github.com/reprorehab/2025-pod5) |
+
+*Note: Placeholder repositories for [2025-pod1](https://github.com/reprorehab/2025-pod1), [2025-pod2](https://github.com/reprorehab/2025-pod2), and [2025-pod4](https://github.com/reprorehab/2025-pod4) remain on GitHub pending TA confirmation.*
+
+## 2024–2025 Cohort
+
+| Pod | Focus / Tools | TAs | Status | Webpage | GitHub Repo |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **2024 Pod 1** | R & R Markdown (scripts and guides) | — | Archived | [Webpage](https://reprorehab.github.io/2024-pod1/) | [reprorehab/2024-pod1](https://github.com/reprorehab/2024-pod1) |
+| **2024 Pod 2** | Python (activities, presentations, syllabus, and TA project) | — | Archived | [Webpage](https://reprorehab.github.io/2024-pod2/) | [reprorehab/2024-pod2](https://github.com/reprorehab/2024-pod2) |
+| **2024 Pod 3** | R & Jupyter notebooks (codebooks) | Andrew Hooyman & Rini Varghese | Archived | [Webpage](https://reprorehab.github.io/2024-pod3/) | [reprorehab/2024-pod3](https://github.com/reprorehab/2024-pod3) |
+| **2024 Pod 4** | Notebooks, visualization scripts, and meeting resources | — | Archived | [Webpage](https://reprorehab.github.io/2024-pod4/) | [reprorehab/2024-pod4](https://github.com/reprorehab/2024-pod4) |
+
+## 2023–2024 Cohort
+
+| Pod | Focus / Tools | Status | Webpage | GitHub Repo |
+| :--- | :--- | :--- | :--- | :--- |
+| **2023 Pod 1** | MATLAB & Python Bootcamp materials and TA project | Archived | [Webpage](https://reprorehab.github.io/2023-pod1/) | [reprorehab/2023-pod1](https://github.com/reprorehab/2023-pod1) |
+| **2023 Pod 2** | R tutorials and example scripts | Archived | [Webpage](https://reprorehab.github.io/2023-pod2/) | [reprorehab/2023-pod2](https://github.com/reprorehab/2023-pod2) |
+| **2023 Pod 3** | R & R Markdown tutorials and meeting minutes | Archived | [Webpage](https://reprorehab.github.io/2023-pod3/) | [reprorehab/2023-pod3](https://github.com/reprorehab/2023-pod3) |
+| **2023 Pod 4** | Carpentries curriculum materials | Archived | [Webpage](https://reprorehab.github.io/2023-pod4/) | [reprorehab/2023-pod4](https://github.com/reprorehab/2023-pod4) |
+
+## 2022–2023 Cohort
+
+| Cohort | Focus / Tools | Status | Webpage | GitHub Repo |
+| :--- | :--- | :--- | :--- | :--- |
+| **2022** | Inaugural cohort syllabus, schedule, and MATLAB / Python / R Bootcamp | Archived | [Webpage](https://reprorehab.github.io/2022/) | [reprorehab/2022](https://github.com/reprorehab/2022) |
