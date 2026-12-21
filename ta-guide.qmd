@@ -37,15 +37,19 @@ Quick 3-point PR review checklist:
 
 ### Start of Each Cohort Year (~15 minutes)
 
-1. Create org teams `YYYY-pod1-tas` through `YYYY-pod5-tas`.
-2. Create `YYYY-pod1` through `YYYY-pod5` from [`reprorehab/pod-template`](https://github.com/reprorehab/pod-template).
-3. Enable GitHub Pages (`main` / root) on each pod repo and grant **Maintain** access to its `YYYY-podN-tas` team.
-4. Set repository descriptions and standardized topics (`cohort-YYYY`, `pod-N`).
-5. Update `reprorehab.github.io` and `.github/profile/README.md` to feature the new cohort on the front page.
+1. Verify and update the active NIH grant award number in `pod-template/.zenodo.json` (`R25HD105583` covers 2022–2027 and should be reviewed and updated annually starting in 2027) before creating the new cohort repos.
+2. Create org teams `YYYY-pod1-tas` through `YYYY-pod5-tas`.
+3. Create `YYYY-pod1` through `YYYY-pod5` from [`reprorehab/pod-template`](https://github.com/reprorehab/pod-template).
+4. Enable GitHub Pages (`main` / root) on each pod repo and grant **Maintain** access to its `YYYY-podN-tas` team.
+5. Set repository descriptions and standardized topics (`cohort-YYYY`, `pod-N`).
+6. Have TAs populate `README.md` (including the Phase 1 Bootcamp and Phase 2 January–April schedule tables), `CITATION.cff`, and `.zenodo.json`.
+7. Update `reprorehab.github.io` and `.github/profile/README.md` to feature the new cohort on the front page.
 
 ### End of Each Cohort Year (~15 minutes)
 
 1. Confirm with TAs whether any unused pod repos have materials hosted elsewhere (import if so; clean up unused stubs).
-2. Enable **Archived** (read-only) mode on completed `YYYY-podN` repos (GitHub Pages sites remain live).
-3. Move `YYYY` from **Active Cohort** to **Past Cohorts** on `reprorehab.github.io` and `.github/profile/README.md`.
-4. Retire or clear write permissions on `YYYY-podN-tas` teams.
+2. Finalize `CITATION.cff` and `.zenodo.json` for each completed pod (removing any placeholder ORCID lines if unused), toggle the repo **ON** in Zenodo, and cut GitHub Release `vYYYY.0` to mint a persistent DOI under the `reprorehab` Zenodo Community.
+3. Optionally add the custom NIH award (`R25HD105583`, or the renewed award number) via Zenodo's **Edit -> Funding -> Add custom award** UI, and record the minted Zenodo DOI badge in the pod `README.md` and `past-cohorts.qmd`.
+4. Enable **Archived** (read-only) mode on completed `YYYY-podN` repos (GitHub Pages sites remain live).
+5. Move `YYYY` from **Active Cohort** to **Past Cohorts** on `reprorehab.github.io` and `.github/profile/README.md`.
+6. Retire or clear write permissions on `YYYY-podN-tas` teams.
