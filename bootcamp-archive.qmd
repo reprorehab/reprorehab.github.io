@@ -4,6 +4,8 @@ title: "Bootcamp Archive (2022–2024)"
 
 The **ReproRehab Bootcamp Archive** consolidates and deduplicates the shared, pod-independent Bootcamp modules originally distributed across the 2022, 2023, and 2024 cohorts.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25508211.svg)](https://doi.org/10.5281/zenodo.25508211)
+
 ```{=html}
 <div class="hero-actions" style="margin-bottom: 1.5rem;">
   <a class="btn-primary-brand" href="https://reprorehab.github.io/bootcamp-archive/">Open Archive Webpage</a>
@@ -23,6 +25,10 @@ The **ReproRehab Bootcamp Archive** consolidates and deduplicates the shared, po
 | **Week 3: Open Datasets** | Data sharing slides | [`week3-open-datasets/`](https://github.com/reprorehab/bootcamp-archive/tree/main/week3-open-datasets) |
 | **Helpful Resources** | R practice exercises (Andrew Hooyman) and R data cleaning and merging example | [`helpful-resources/`](https://github.com/reprorehab/bootcamp-archive/tree/main/helpful-resources) |
 | **Lecture Reading List** | Supporting papers, tutorials, and reproducibility references | [`Resources.md`](https://github.com/reprorehab/bootcamp-archive/blob/main/Resources.md) |
+
+## Citation
+
+If you use materials from this archive, please cite it via Zenodo ([10.5281/zenodo.25508211](https://doi.org/10.5281/zenodo.25508211)) or view [`CITATION.cff`](https://github.com/reprorehab/bootcamp-archive/blob/main/CITATION.cff).
 
 ## License
 
