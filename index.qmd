@@ -80,9 +80,9 @@ title-block-style: none
   <div class="pod-card">
     <div>
       <h3>Pod 5</h3>
-      <div class="pod-card-focus">2026 Cohort Pod 5</div>
-      <p>Pod repository and webpage for Bootcamp materials, Self-Guided Learning, and TA projects. Details updated by TAs.</p>
-      <div class="pod-card-meta"><strong>Format:</strong> Markdown &amp; GitHub Pages</div>
+      <div class="pod-card-focus">Advanced Pod (Quarto Curriculum)</div>
+      <p>Eight-week advanced reproducibility curriculum covering ML reporting (CLAIM/TRIPOD+AI), pre-registration, custom analysis pipelines, and Quarto supplemental materials.</p>
+      <div class="pod-card-meta"><strong>TA:</strong> Andrew Hooyman</div>
     </div>
     <div class="pod-card-links">
       <a class="btn-primary-brand" href="https://reprorehab.github.io/2026-pod5/">Pod Webpage</a>
