@@ -1,0 +1,50 @@
+name: Collect Impact Metrics
+
+on:
+  workflow_dispatch:
+    inputs:
+      skip_zenodo:
+        description: "Skip Zenodo API requests (useful if Zenodo blocks runner IPs)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  collect-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip && pip install -r scripts/requirements.txt
+
+      - name: Run unit tests
+        run: pytest tests/test_collect_impact_metrics.py -v
+
+      - name: Collect impact metrics snapshots
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          SHOULD_SKIP_ZENODO: ${{ inputs.skip_zenodo }}
+        run: |
+          if [ "$SHOULD_SKIP_ZENODO" = "true" ]; then
+            python scripts/collect_impact_metrics.py --output-directory reports --skip-zenodo
+          else
+            python scripts/collect_impact_metrics.py --output-directory reports
+          fi
+
+      - name: Upload impact metrics artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: reprorehab-impact-metrics
+          path: reports/
+          retention-days: 30

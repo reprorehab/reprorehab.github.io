@@ -179,3 +179,30 @@ table {
   color: var(--brand-muted);
   font-size: 0.9rem;
 }
+
+.start-here-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1rem;
+  margin-bottom: 2.25rem;
+}
+
+.start-here-card {
+  border-top-color: var(--brand-secondary);
+  background-color: var(--brand-surface);
+}
+
+.citation-box {
+  background-color: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-left: 4px solid var(--brand-primary);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  margin-top: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.citation-box p:last-child {
+  margin-bottom: 0;
+}

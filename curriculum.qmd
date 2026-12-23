@@ -1,0 +1,21 @@
+---
+title: "Curriculum Finder"
+toc: false
+listing:
+  contents: data/curriculum.yml
+  type: table
+  fields: [title, language, level, cohort, categories, description]
+  field-display-names:
+    title: "Module"
+    language: "Language / Tools"
+    level: "Level"
+    cohort: "Cohort"
+    categories: "Topics"
+    description: "Description"
+  filter-ui: true
+  sort-ui: [title, language, level, cohort]
+  categories: true
+  page-size: 30
+---
+
+Search, sort, and filter ReproRehab modules across the deduplicated **Bootcamp Archive** and the **2022–2026** cohorts by language, difficulty level, or topic tag. Use the filter box below to search across all fields, or select a category on the right to narrow results.

@@ -1,0 +1,7 @@
+# Auth-gated or bot-blocking URLs excluded from automated link checking
+^https?://drive\.google\.com/
+^https?://docs\.google\.com/
+^https?://.*\.slack\.com/
+^https?://.*sharepoint\.com/
+^https?://(www\.)?linkedin\.com/
+^https?://example\.com

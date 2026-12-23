@@ -1,0 +1,183 @@
+- title: "Intro Python (Weeks 1-2, Colab-Ready)"
+  path: "https://github.com/reprorehab/bootcamp-archive/tree/main/intro-python"
+  language: "Python"
+  level: "Beginner"
+  cohort: "Bootcamp Archive"
+  categories: ["Python", "Jupyter", "Colab", "Beginner"]
+  description: "First-time programming tutorials and browser-runnable Google Colab notebooks covering Python basics and functions."
+
+- title: "MATLAB Joint-Angle & Adaptation Pipeline"
+  path: "https://github.com/reprorehab/bootcamp-archive/tree/main/matlab"
+  language: "MATLAB"
+  level: "Beginner"
+  cohort: "Bootcamp Archive"
+  categories: ["MATLAB", "Reproducibility", "Biomechanics"]
+  description: "Reproducible joint-angle analysis pipeline, motor adaptation simulation, and completed reference scripts."
+
+- title: "R EEG Data Merging & Wrangling"
+  path: "https://github.com/reprorehab/bootcamp-archive/tree/main/r"
+  language: "R"
+  level: "Beginner"
+  cohort: "Bootcamp Archive"
+  categories: ["R", "Data Wrangling", "EEG"]
+  description: "Introductory R scripts and sample CSV data for merging and cleaning EEG datasets."
+
+- title: "Machine Learning Curated Lectures & Tutorials"
+  path: "https://github.com/reprorehab/bootcamp-archive/tree/main/machine-learning"
+  language: "Python / Conceptual"
+  level: "Intermediate"
+  cohort: "Bootcamp Archive"
+  categories: ["Machine Learning", "Reading List"]
+  description: "Curated supervised and unsupervised machine learning video lectures, slides, and tutorial links."
+
+- title: "Week 2: Data Management & Study Templates"
+  path: "https://github.com/reprorehab/bootcamp-archive/tree/main/week2-data-management"
+  language: "MATLAB / Conceptual"
+  level: "Beginner"
+  cohort: "Bootcamp Archive"
+  categories: ["Data Management", "FAIR", "MATLAB"]
+  description: "Data management and standardization slides, Finley MATLAB code, and Liew study templates."
+
+- title: "Week 3: Open Datasets & Data Sharing"
+  path: "https://github.com/reprorehab/bootcamp-archive/tree/main/week3-open-datasets"
+  language: "Conceptual"
+  level: "Beginner"
+  cohort: "Bootcamp Archive"
+  categories: ["Open Science", "Data Sharing", "FAIR"]
+  description: "Slides and guidance on publishing and reusing open rehabilitation research datasets."
+
+- title: "Helpful R Practice & Merging Resources"
+  path: "https://github.com/reprorehab/bootcamp-archive/tree/main/helpful-resources"
+  language: "R"
+  level: "Beginner"
+  cohort: "Bootcamp Archive"
+  categories: ["R", "Data Cleaning", "Practice"]
+  description: "R practice exercises and a worked example for cleaning and merging research spreadsheets."
+
+- title: "MATLAB Free Exploration & Partial Least Squares"
+  path: "https://github.com/reprorehab/2022/tree/main/MATLAB/Pod4_Wright"
+  language: "MATLAB"
+  level: "Intermediate"
+  cohort: "2022 (Pod 4)"
+  categories: ["MATLAB", "Statistics", "PLS"]
+  description: "MATLAB analysis scripts, helper functions, and a partial least squares example (with links to .mat datasets)."
+
+- title: "MATLAB Segmented Data Key"
+  path: "https://github.com/reprorehab/2022/tree/main/MATLAB/Pod5_Kettlety"
+  language: "MATLAB"
+  level: "Beginner"
+  cohort: "2022 (Pod 5)"
+  categories: ["MATLAB", "Biomechanics"]
+  description: "Example MATLAB script demonstrating segmented dataset indexing from the inaugural cohort."
+
+- title: "MATLAB, Git/GitHub & FAIR Principles"
+  path: "https://reprorehab.github.io/2023-pod1/"
+  language: "MATLAB"
+  level: "Beginner"
+  cohort: "2023 (Pod 1)"
+  categories: ["MATLAB", "Git/GitHub", "FAIR", "Visualization", "Statistics"]
+  description: "Seven-week curriculum covering JSON metadata, Git collaboration, FAIR principles, motion capture CSV parsing, plotting, and mixed models."
+
+- title: "R & R Markdown Tutorials"
+  path: "https://reprorehab.github.io/2023-pod3/"
+  language: "R"
+  level: "Beginner"
+  cohort: "2023 (Pod 3)"
+  categories: ["R", "R Markdown", "Reproducibility"]
+  description: "R and R Markdown tutorials, walkthrough notebooks, and weekly meeting notes."
+
+- title: "Software Carpentries Curriculum Materials"
+  path: "https://reprorehab.github.io/2023-pod4/"
+  language: "Git / Shell / Python / R"
+  level: "Beginner"
+  cohort: "2023 (Pod 4)"
+  categories: ["Git/GitHub", "Carpentries", "Reproducibility"]
+  description: "Cohort materials adapted from Software Carpentries reproducible research lessons."
+
+- title: "MATLAB EMG, Motion Capture & Linear Regression"
+  path: "https://github.com/reprorehab/2024-pod1/tree/main/matlab"
+  language: "MATLAB"
+  level: "Beginner"
+  cohort: "2024 (Pod 1)"
+  categories: ["MATLAB", "EMG", "Motion Capture", "Regression"]
+  description: "Five progressive MATLAB scripts covering conditionals, loops, EMG basics, motion capture, figures, and linear regression."
+
+- title: "Python Weekly Activities & Practice Scripts"
+  path: "https://reprorehab.github.io/2024-pod2/"
+  language: "Python"
+  level: "Beginner"
+  cohort: "2024 (Pod 2)"
+  categories: ["Python", "Data Wrangling", "Visualization"]
+  description: "Weekly Python activity scripts, answer keys, lecture slides, and supplemental visualization examples (Weeks 2-8)."
+
+- title: "R & Jupyter Codebooks"
+  path: "https://reprorehab.github.io/2024-pod3/"
+  language: "R / Jupyter"
+  level: "Intermediate"
+  cohort: "2024 (Pod 3)"
+  categories: ["R", "Jupyter", "Data Wrangling"]
+  description: "Weekly Jupyter notebook codebooks covering reproducible R workflows across the 2024-2025 cohort."
+
+- title: "Interactive Data Visualization in R (ggplot2 & plotly)"
+  path: "https://reprorehab.github.io/2024-pod4/ta-projects/data-visualization/DataVis.html"
+  language: "R / R Markdown"
+  level: "Intermediate"
+  cohort: "2024 (Pod 4)"
+  categories: ["R", "Visualization", "ggplot2", "plotly"]
+  description: "Rendered R Markdown guide and interactive HTML plots using ggplot2, plotly, and heatmaply."
+
+- title: "Beginner MATLAB & Python (Weeks 1-8)"
+  path: "https://reprorehab.github.io/2025-pod2/"
+  language: "MATLAB / Python"
+  level: "Beginner"
+  cohort: "2025 (Pod 2)"
+  categories: ["MATLAB", "Python", "Beginner", "ETL"]
+  description: "Eight-week beginner MATLAB and Python curriculum alongside a Python workblock attendance ETL pipeline."
+
+- title: "Advanced R & Jupyter Book"
+  path: "https://reprorehab.github.io/2025-pod3/"
+  language: "R / Jupyter Book"
+  level: "Advanced"
+  cohort: "2025 (Pod 3)"
+  categories: ["R", "Jupyter Book", "Statistics", "Reproducibility"]
+  description: "Interactive Jupyter Book covering advanced R workflows and a Colab-to-GitHub tutorial."
+
+- title: "Machine Learning from Scratch (Python & Quarto)"
+  path: "https://reprorehab.github.io/2025-pod5/"
+  language: "Python / Quarto"
+  level: "Intermediate"
+  cohort: "2025 (Pod 5)"
+  categories: ["Python", "Quarto", "Machine Learning", "Clustering", "Regression"]
+  description: "Quarto textbook teaching regression, clustering, and dimensionality reduction from scratch in Python."
+
+- title: "R & Quarto Bootcamp Lessons & Independent Toolkit"
+  path: "https://reprorehab.github.io/2026-pod1/"
+  language: "R / Quarto"
+  level: "Beginner"
+  cohort: "2026 (Pod 1)"
+  categories: ["R", "Quarto", "Data Manipulation", "Reproducibility"]
+  description: "Active 2026-2027 Pod 1 Bootcamp featuring eight R/Quarto lessons and an independent learning toolkit."
+
+- title: "Advanced R, Jupyter Book & Cloud Computing"
+  path: "https://reprorehab.github.io/2026-pod3/"
+  language: "R / Python / Jupyter Book"
+  level: "Advanced"
+  cohort: "2026 (Pod 3)"
+  categories: ["R", "Jupyter Book", "Cloud Computing", "Text Analysis", "Statistics"]
+  description: "Weekly codebooks covering data import, cleaning, visualization, statistics, text analysis, and cloud computing."
+
+- title: "Intermediate MATLAB & Python Sessions"
+  path: "https://reprorehab.github.io/2026-pod4/"
+  language: "MATLAB / Python"
+  level: "Intermediate"
+  cohort: "2026 (Pod 4)"
+  categories: ["MATLAB", "Python", "Quarto", "Peer Learning"]
+  description: "Weekly learner-led programming concept presentations in MATLAB or Python with paired supplemental materials."
+
+- title: "Advanced Reproducibility, CLAIM/TRIPOD+AI & Pre-Registration"
+  path: "https://reprorehab.github.io/2026-pod5/"
+  language: "Quarto / Conceptual"
+  level: "Advanced"
+  cohort: "2026 (Pod 5)"
+  categories: ["Quarto", "Machine Learning", "Pre-Registration", "Reporting Guidelines"]
+  description: "Eight-week advanced curriculum covering ML reporting checklists (CLAIM, TRIPOD+AI), pre-registration, and custom pipelines."

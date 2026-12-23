@@ -21,6 +21,45 @@ title-block-style: none
 </div>
 ```
 
+## Start Here
+
+```{=html}
+<div class="start-here-grid">
+  <div class="pod-card start-here-card">
+    <div>
+      <h3>New Learner</h3>
+      <p>Join your 2026–2027 pod for weekly Bootcamp sessions, starter code, and Self-Guided Learning milestones.</p>
+    </div>
+    <div class="pod-card-links">
+      <a class="btn-primary-brand" href="#active-cohort-2026-2027">Explore 2026 Cohort</a>
+      <a class="btn-outline-brand" href="curriculum.html">Curriculum Finder</a>
+    </div>
+  </div>
+
+  <div class="pod-card start-here-card">
+    <div>
+      <h3>Self-Guided Researcher</h3>
+      <p>Search reproducible research modules by language, level, and topic, or browse the deduplicated 2022–2024 Bootcamp Archive.</p>
+    </div>
+    <div class="pod-card-links">
+      <a class="btn-primary-brand" href="curriculum.html">Browse Curriculum</a>
+      <a class="btn-outline-brand" href="bootcamp-archive.html">Bootcamp Archive</a>
+    </div>
+  </div>
+
+  <div class="pod-card start-here-card">
+    <div>
+      <h3>Incoming TA</h3>
+      <p>Set up a new pod repository from the standard template, review learner Pull Requests, and prepare end-of-year Zenodo releases.</p>
+    </div>
+    <div class="pod-card-links">
+      <a class="btn-primary-brand" href="ta-guide.html">TA &amp; Organizer Guide</a>
+      <a class="btn-outline-brand" href="https://reprorehab.github.io/pod-template/">Pod Template</a>
+    </div>
+  </div>
+</div>
+```
+
 ## Active Cohort: 2026–2027 Pods {#active-cohort-2026-2027}
 
 ```{=html}
@@ -128,5 +167,14 @@ title-block-style: none
       <a class="btn-outline-brand" href="past-cohorts.html">Past Cohorts</a>
     </div>
   </div>
+</div>
+```
+
+## How to Cite ReproRehab
+
+```{=html}
+<div class="citation-box">
+  <p>ReproRehab is supported by the National Institutes of Health (NIH) Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD) Award <strong>R25HD105583</strong>.</p>
+  <p>Archived curricula and persistent DOIs are published in the <a href="https://zenodo.org/communities/reprorehab"><strong>ReproRehab Zenodo Community</strong></a>. To cite the shared 2022–2024 Bootcamp Archive, use DOI <a href="https://doi.org/10.5281/zenodo.25508211"><strong>10.5281/zenodo.25508211</strong></a> or view <a href="https://github.com/reprorehab/bootcamp-archive/blob/main/CITATION.cff"><code>CITATION.cff</code></a>.</p>
 </div>
 ```

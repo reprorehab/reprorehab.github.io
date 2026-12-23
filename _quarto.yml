@@ -1,10 +1,16 @@
 project:
   type: website
+  render:
+    - "*.qmd"
+    - "!scripts/"
+    - "!tests/"
+    - "!reports/"
 
 website:
   title: "ReproRehab"
   site-url: "https://reprorehab.github.io"
   repo-url: "https://github.com/reprorehab/reprorehab.github.io"
+  search: true
   navbar:
     logo: images/reprorehab-logo.webp
     logo-alt: "ReproRehab"
@@ -12,6 +18,10 @@ website:
     left:
       - href: index.qmd
         text: "Home & 2026 Cohort"
+      - href: curriculum.qmd
+        text: "Curriculum Finder"
+      - href: ta-projects.qmd
+        text: "TA Showcase"
       - href: past-cohorts.qmd
         text: "Past Cohorts"
       - href: bootcamp-archive.qmd
@@ -25,7 +35,7 @@ website:
       - text: "reprorehab.usc.edu"
         href: https://www.reprorehab.usc.edu
   page-footer:
-    left: "ReproRehab | Licensed under [CC-BY-4.0](https://github.com/reprorehab/reprorehab.github.io/blob/main/LICENSE)"
+    left: "ReproRehab | Supported by NIH NICHD Award R25HD105583 | Licensed under [CC-BY-4.0](https://github.com/reprorehab/reprorehab.github.io/blob/main/LICENSE)"
     right:
       - text: "GitHub Organization"
         href: https://github.com/reprorehab

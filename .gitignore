@@ -39,3 +39,6 @@ _site/
 .quarto/
 _freeze/
 _book/
+
+# Generated Impact Metrics Reports
+reports/

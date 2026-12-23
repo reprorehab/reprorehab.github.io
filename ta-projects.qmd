@@ -1,0 +1,19 @@
+---
+title: "TA Showcase"
+toc: false
+listing:
+  contents: data/ta-projects.yml
+  type: grid
+  fields: [title, author, cohort, tools, categories, description]
+  field-display-names:
+    author: "TA Author(s)"
+    cohort: "Cohort"
+    tools: "Tools"
+  categories: true
+  filter-ui: true
+  sort-ui: [title, author, cohort]
+---
+
+Browse completed Teaching Assistant (TA) projects developed alongside ReproRehab's Self-Guided Learning phase. Filter by topic or search by author, cohort, or tool.
+
+*2026–2027 TAs: At the end of the cohort year, add your completed project entry to [`data/ta-projects.yml`](https://github.com/reprorehab/reprorehab.github.io/blob/main/data/ta-projects.yml) via Pull Request so it appears in this showcase.*

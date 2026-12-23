@@ -37,7 +37,7 @@ Quick 3-point PR review checklist:
 
 ### Start of Each Cohort Year (~15 minutes)
 
-1. Verify and update the active NIH grant award number in `pod-template/.zenodo.json` (`R25HD105583` covers 2022–2027 and should be reviewed and updated annually starting in 2027) before creating the new cohort repos.
+1. Verify and update the active NIH grant award number in both `pod-template/.zenodo.json` and `reprorehab.github.io/_quarto.yml` (portal footer) (`R25HD105583` covers 2022–2027 and should be reviewed and updated annually starting in 2027) before creating the new cohort repos.
 2. Create org teams `YYYY-pod1-tas` through `YYYY-pod5-tas`.
 3. Create `YYYY-pod1` through `YYYY-pod5` from [`reprorehab/pod-template`](https://github.com/reprorehab/pod-template).
 4. Enable GitHub Pages (`main` / root) on each pod repo and grant **Maintain** access to its `YYYY-podN-tas` team.

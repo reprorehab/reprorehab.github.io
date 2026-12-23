@@ -1,0 +1,39 @@
+- title: "Workblock Attendance ETL Pipeline"
+  path: "https://github.com/reprorehab/2025-pod2/tree/main/contents/TA_Project/Jin"
+  author: "Jinseok Oh"
+  cohort: "2025-2026 (Pod 2)"
+  tools: "Python / CSV / ETL"
+  categories: ["Python", "Data Engineering", "ETL", "Reproducibility"]
+  description: "Staged human-in-the-loop ETL pipeline transforming messy session attendance logs into normalized, timezone-enriched analysis tables."
+
+- title: "Google Colab & GitHub Workflow Tutorial"
+  path: "https://github.com/reprorehab/2025-pod3/tree/main/ta-projects/colab-github-tutorial"
+  author: "Andrew Hooyman"
+  cohort: "2025-2026 (Pod 3)"
+  tools: "Python / Jupyter / Google Colab"
+  categories: ["Python", "Jupyter", "Colab", "Git/GitHub"]
+  description: "Step-by-step walkthrough notebook demonstrating how to run analyses in Google Colab and commit notebooks directly to GitHub."
+
+- title: "Interactive Data Visualization in R"
+  path: "https://reprorehab.github.io/2024-pod4/ta-projects/data-visualization/DataVis.html"
+  author: "Amanda Gahlot"
+  cohort: "2024-2025 (Pod 4)"
+  tools: "R / R Markdown / ggplot2 / plotly / heatmaply"
+  categories: ["R", "R Markdown", "Visualization", "Interactive"]
+  description: "Reproducible R Markdown guide and live interactive HTML plots illustrating best practices for sharing visual results."
+
+- title: "Python Weekly Activity Templates & Analysis Pipeline"
+  path: "https://github.com/reprorehab/2024-pod2/tree/main/ta-projects/devin-and-duncan"
+  author: "Devin Austin & Duncan Tulimieri"
+  cohort: "2024-2025 (Pod 2)"
+  tools: "Python"
+  categories: ["Python", "Templates", "Reproducibility"]
+  description: "Six-week progression (Weeks 3-8) of TA-built Python scripts and activity templates created alongside Self-Guided Learning."
+
+- title: "MATLAB Live Scripts & Analysis Pipelines"
+  path: "https://github.com/reprorehab/2023-pod1/tree/main/ta-projects/devin-and-duncan"
+  author: "Devin Austin & Duncan Tulimieri"
+  cohort: "2023-2024 (Pod 1)"
+  tools: "MATLAB / Live Scripts"
+  categories: ["MATLAB", "Live Scripts", "Reproducibility"]
+  description: "MATLAB main scripts and Live Scripts demonstrating reproducible analysis workflows developed during the 2023-2024 cohort."
